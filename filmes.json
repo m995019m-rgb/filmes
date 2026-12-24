@@ -3,7 +3,7 @@
  "items": [
   {
    "title": "Love Kills",
-   "genre": "Suspense / fantasia",
+   "category": "Suspense / fantasia",
    "date": "26/08/2026",
    "channel": "O2 Play",
    "videoId": "kfrz_DYAMg4",
@@ -11,7 +11,7 @@
   },
   {
    "title": "A Lei",
-   "genre": "Drama",
+   "category": "Drama",
    "date": "26/11/2026",
    "channel": "O2 Play",
    "videoId": "xnKJ3xW41x8",
@@ -19,7 +19,7 @@
   },
   {
    "title": "Andor",
-   "genre": "Documentário",
+   "category": "Documentário",
    "date": "05/11/2026",
    "channel": "O2 Play",
    "videoId": "O7nLLztUjMU",
@@ -27,7 +27,7 @@
   },
   {
    "title": "A Lei da Água (Novo Código Florestal)",
-   "genre": "Documentário",
+   "category": "Documentário",
    "date": "01/09/2016",
    "channel": "O2 Play Filmes",
    "videoId": "jgq_SXU1qzc",
@@ -35,7 +35,7 @@
   },
   {
    "title": "A Percepção do Medo",
-   "genre": "Terror / ação",
+   "category": "Terror / ação",
    "date": "15/10/2026",
    "channel": "O2 Play",
    "videoId": "Zy3AJxjhE2g",
@@ -43,7 +43,7 @@
   },
   {
    "title": "Curupira: O Demônio da Floresta",
-   "genre": "Terror / ação",
+   "category": "Terror / ação",
    "date": "22/10/2026",
    "channel": "O2 Play",
    "videoId": "j7_U2ukwMm0",
@@ -51,7 +51,7 @@
   },
   {
    "title": "O Buscador",
-   "genre": "Drama / comédia",
+   "category": "Drama / comédia",
    "date": "17/09/2026",
    "channel": "O2 Play",
    "videoId": "OO-QQA5OMiA",
@@ -59,7 +59,7 @@
   },
   {
    "title": "O Estranho Thomas",
-   "genre": "Fantasia / suspense",
+   "category": "Fantasia / suspense",
    "date": "22/06/2026",
    "channel": "Runtime Brasil",
    "videoId": "TMxPmCjnfXs",
@@ -67,7 +67,7 @@
   },
   {
    "title": "O Esconderijo",
-   "genre": "Ação / suspense",
+   "category": "Ação / suspense",
    "date": "14/12/2026",
    "channel": "Runtime Brasil",
    "videoId": "e2ror7W17fk",
@@ -75,7 +75,7 @@
   },
   {
    "title": "O Sono da Morte",
-   "genre": "Terror / drama",
+   "category": "Terror / drama",
    "date": "09/07/2026",
    "channel": "Runtime Brasil",
    "videoId": "M8YHxw27udc",
@@ -83,7 +83,7 @@
   },
   {
    "title": "A Rebelião",
-   "genre": "Ação / ficção científica",
+   "category": "Ação / ficção científica",
    "date": "09/12/2026",
    "channel": "Diamond Films Plus Brasil",
    "videoId": "gmTGlU8Svf4",
@@ -91,7 +91,7 @@
   },
   {
    "title": "Exploração Europa",
-   "genre": "Ficção científica",
+   "category": "Ficção científica",
    "date": "16/12/2026",
    "channel": "Diamond Films Plus Brasil",
    "videoId": "VQaB7sH5zOs",
@@ -99,7 +99,7 @@
   },
   {
    "title": "Sol da Meia-Noite",
-   "genre": "Romance / drama",
+   "category": "Romance / drama",
    "date": "20/11/2026",
    "channel": "Diamond Films Plus Brasil",
    "videoId": "2IGZEFrEzxY",
@@ -107,7 +107,7 @@
   },
   {
    "title": "O Grande Herói",
-   "genre": "Ação / guerra",
+   "category": "Ação / guerra",
    "date": "08/10/2026",
    "channel": "Diamond Films Plus Brasil",
    "videoId": "KweB1VtP3Ow",
@@ -115,7 +115,7 @@
   },
   {
    "title": "Operation Chromite",
-   "genre": "Guerra / ação",
+   "category": "Guerra / ação",
    "date": "21/08/2026",
    "channel": "Diamond Films Plus Brasil",
    "videoId": "6mHLr1eDYOI",
@@ -123,7 +123,7 @@
   },
   {
    "title": "Abraço",
-   "genre": "Drama",
+   "category": "Drama",
    "date": "12/11/2026",
    "channel": "O2 Play",
    "videoId": "Tr81KUmwBOM",
